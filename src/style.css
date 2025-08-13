@@ -1,0 +1,24 @@
+
+.root {
+    -fx-background-color: #121212;
+}
+.container {
+    -fx-background-radius: 15;
+    -fx-background-color: #333333;
+}
+.taskTrack {
+    -fx-background-color: linear-gradient(to bottom, #b19cd9, #4b0082);
+}
+
+.label {
+    -fx-font-weight: bold;
+}
+.button {
+    -fx-background-color: #0097a7;
+    -fx-text-fill: white;
+    -fx-background-radius: 5;
+}
+
+.button:hover {
+    -fx-background-color: #00bcd4;
+}

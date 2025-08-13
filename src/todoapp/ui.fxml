@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="400.0" styleClass="root" stylesheets="@../style.css" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <HBox alignment="CENTER_LEFT" prefHeight="118.0" prefWidth="235.0" styleClass="container">
+         <children>
+            <VBox prefHeight="78.0" prefWidth="231.0">
+               <children>
+                  <Label prefHeight="27.0" prefWidth="123.0" text="TodoApp" textFill="WHITE">
+                     <font>
+                        <Font name="Arial Narrow" size="27.0" />
+                     </font>
+                  </Label>
+                  <Label prefHeight="54.0" prefWidth="215.0" text="A simple app where user can add a list of what to do, update, checked when done and option to remove it." textFill="WHITE" wrapText="true">
+                     <font>
+                        <Font name="Arial Narrow" size="11.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" prefHeight="30.0" prefWidth="77.0" style="-fx-background-radius: 200;" styleClass="taskTrack" stylesheets="@../style.css">
+               <children>
+                  <Label alignment="CENTER" text="1/4" textFill="#fff9f9">
+                     <font>
+                        <Font name="Arial Narrow" size="43.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding></HBox>
+      <HBox alignment="CENTER" prefHeight="53.0" prefWidth="340.0">
+         <children>
+            <TextField prefHeight="28.0" prefWidth="293.0" style="-fx-background-color: #333;" />
+            <Button mnemonicParsing="false" prefHeight="28.0" prefWidth="36.0" text="Button" />
+         </children>
+      </HBox>
+   </children>
+   <padding>
+      <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+   </padding>
+</VBox>
